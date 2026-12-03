@@ -1,0 +1,293 @@
+Organism / Description,Accession,Identity (%),E-value,Bit Score,Alignment Length,Query Start,Query End,Subject Start,Subject End,Gaps
+"Homo sapiens INS-IGF2 readthrough (INS-IGF2), RefSeqGene on chromosome 11",NG_050578,100.0,0.0,15542.5,8416,1,8416,16,8431,0
+"Homo sapiens insulin (INS), RefSeqGene on chromosome 11",NG_007114,100.0,0.0,15542.5,8416,1,8416,1,8416,0
+"Homo sapiens chromosome 11, clone RP11-889I17, complete sequence",AC132217,100.0,0.0,15542.5,8416,1,8416,81434,89849,0
+"Homo sapiens chromosome 11, clone RP4-539G11, complete sequence",AC130303,99.37,0.0,8381.22,4629,1,4625,122671,127296,7
+"Homo sapiens chromosome 11, clone RP4-539G11, complete sequence",AC130303,99.14,0.0,7552.07,4204,4220,8416,126991,131188,13
+"Homo sapiens tyrosine hydroxylase (TH), RefSeqGene on chromosome 11",NG_008128,100.0,0.0,7878.93,4266,1,4266,10612,14877,0
+"Homo sapiens tyrosine hydroxylase (TH) gene, 3' end; insulin (INS) gene, complete cds; insulin-like growth factor 2 (IGF2) gene, 5' end",L15440,98.74,0.0,7454.2,4207,4219,8416,3481,7672,24
+"Homo sapiens tyrosine hydroxylase (TH) gene, 3' end; insulin (INS) gene, complete cds; insulin-like growth factor 2 (IGF2) gene, 5' end",L15440,99.03,0.0,6817.1,3808,823,4625,1,3801,12
+"Homo sapiens haplotype ICa tyrosine hydroxylase (TH) gene, partial sequence; insulin (INS) gene, complete cds; and insulin-like growth factor 2 (IGF2) gene, partial sequence",AH012037,99.6,0.0,6865.12,3766,4651,8416,3264,7022,7
+"Homo sapiens haplotype ICa tyrosine hydroxylase (TH) gene, partial sequence; insulin (INS) gene, complete cds; and insulin-like growth factor 2 (IGF2) gene, partial sequence",AH012037,99.97,0.0,5836.53,3163,1037,4199,1,3163,0
+"Gorilla gorilla tyrosine hydroxylase (TH) gene, partial cds; tyrosine hydroxylase/insulin intergenic spacer, partial sequence; and insulin precursor (INS) gene, complete cds",AH011815,97.44,0.0,6357.29,3747,4691,8416,3215,6949,33
+"Gorilla gorilla tyrosine hydroxylase (TH) gene, partial cds; tyrosine hydroxylase/insulin intergenic spacer, partial sequence; and insulin precursor (INS) gene, complete cds",AH011815,97.35,0.0,3470.97,2041,2145,4185,1076,3114,2
+"Gorilla gorilla tyrosine hydroxylase (TH) gene, partial cds; tyrosine hydroxylase/insulin intergenic spacer, partial sequence; and insulin precursor (INS) gene, complete cds",AH011815,98.25,0.0,1707.42,974,1085,2058,1,973,1
+"Pongo abelii BAC clone CH276-476G11 from chromosome unknown, complete sequence",AC199962,95.47,0.0,6126.46,3864,4578,8416,44881,41037,44
+"Pongo abelii BAC clone CH276-476G11 from chromosome unknown, complete sequence",AC199962,95.98,0.0,4143.16,2560,4,2548,49076,46517,15
+"Pongo abelii BAC clone CH276-476G11 from chromosome unknown, complete sequence",AC199962,94.4,0.0,2599.36,1697,2579,4274,46517,44829,9
+"Human gene for preproinsulin, from chromosome 11. Includes a highly polymorphic region upstream from the insulin gene containing tandemly repeated sequences",V00565,98.03,0.0,5958.41,3447,4219,7655,1420,4842,34
+"Human gene for preproinsulin, from chromosome 11. Includes a highly polymorphic region upstream from the insulin gene containing tandemly repeated sequences",V00565,98.34,0.0,3053.63,1744,2886,4625,1,1740,8
+"Human gene for preproinsulin, from chromosome 11. Includes a highly polymorphic region upstream from the insulin gene containing tandemly repeated sequences",V00565,98.11,2.85484e-67,276.271,159,7751,7908,4832,4989,2
+"Pongo pygmaeus tyrosine hydroxylase (TH) gene, partial cds; tyrosine hydroxylase/insulin intergenic spacer, partial sequence; and insulin precursor (INS) gene, complete cds",AH011816,95.45,0.0,5919.63,3739,4701,8416,2852,6565,48
+"Pongo pygmaeus tyrosine hydroxylase (TH) gene, partial cds; tyrosine hydroxylase/insulin intergenic spacer, partial sequence; and insulin precursor (INS) gene, complete cds",AH011816,95.78,0.0,2364.83,1469,1086,2548,1,1469,6
+"Pongo pygmaeus tyrosine hydroxylase (TH) gene, partial cds; tyrosine hydroxylase/insulin intergenic spacer, partial sequence; and insulin precursor (INS) gene, complete cds",AH011816,95.08,0.0,1439.66,914,3258,4171,1825,2738,0
+"Pongo pygmaeus tyrosine hydroxylase (TH) gene, partial cds; tyrosine hydroxylase/insulin intergenic spacer, partial sequence; and insulin precursor (INS) gene, complete cds",AH011816,96.5,9.63446e-112,424.003,257,2579,2835,1469,1724,1
+"Pan troglodytes tyrosine hydroxylase (TH) gene, partial cds; and insulin precursor (INS) gene, complete cds",AH011814,96.69,0.0,5201.29,3140,1068,4193,1,3131,23
+"Pan troglodytes tyrosine hydroxylase (TH) gene, partial cds; and insulin precursor (INS) gene, complete cds",AH011814,98.57,0.0,3581.77,2027,6391,8416,4888,6913,2
+"Pan troglodytes tyrosine hydroxylase (TH) gene, partial cds; and insulin precursor (INS) gene, complete cds",AH011814,97.89,0.0,2865.27,1659,4691,6344,3232,4890,5
+"Homo sapiens insulin (INS) gene, complete cds",AH002844,98.33,0.0,4606.66,2634,4219,6845,1420,4044,16
+"Homo sapiens insulin (INS) gene, complete cds",AH002844,98.34,0.0,3053.63,1744,2886,4625,1,1740,8
+Human alpha-type insulin gene and 5' flanking polymorphic region,M10039,98.62,0.0,3982.5,2254,4219,6468,1695,3943,9
+Human alpha-type insulin gene and 5' flanking polymorphic region,M10039,94.19,0.0,809.953,534,4091,4622,1,530,6
+"Homo sapiens insulin-like growth factor 2, antisense (IGF2AS) gene, complete cds",AY375532,100.0,0.0,3561.46,1928,6489,8416,20229,18302,0
+P.troglodytes gene for preproinsulin,X61089,95.84,0.0,3271.54,2041,4320,6343,310,2338,29
+P.troglodytes gene for preproinsulin,X61089,93.34,0.0,922.598,631,3910,4531,1,629,11
+P.troglodytes gene for preproinsulin,X61089,97.92,1.73037e-59,250.418,144,6392,6535,2339,2482,0
+"Homo sapiens insulin isoform U2 (INS) mRNA, complete cds, alternatively spliced",MT335688,100.0,0.0,3144.12,1702,4715,6416,1,1702,0
+Human insulin/IGF-II intergenic region with adult IGF-II promoter,X05331,99.67,0.0,2785.87,1524,6417,7940,1,1523,1
+"Homo sapiens ins gene, partial",AJ009655,99.64,0.0,2545.8,1394,5023,6416,1,1393,1
+"PREDICTED: Chlorocebus sabaeus insulin (INS), transcript variant X2, mRNA",XM_008004634,89.48,0.0,2335.29,1873,2392,4254,1,1847,36
+"PREDICTED: Chlorocebus sabaeus insulin (INS), transcript variant X2, mRNA",XM_008004634,90.91,1.50207e-159,582.815,440,4594,5030,1816,2248,10
+"PREDICTED: Chlorocebus sabaeus insulin (INS), transcript variant X2, mRNA",XM_008004634,91.52,1.01236e-76,307.664,224,6194,6416,2445,2667,2
+"PREDICTED: Chlorocebus sabaeus insulin (INS), transcript variant X2, mRNA",XM_008004634,93.24,3.64109e-76,305.817,207,5204,5410,2243,2449,0
+"PREDICTED: Chlorocebus sabaeus insulin (INS), transcript variant X1, mRNA",XM_008004561,89.48,0.0,2335.29,1873,2392,4254,1,1847,36
+"PREDICTED: Chlorocebus sabaeus insulin (INS), transcript variant X1, mRNA",XM_008004561,90.19,0.0,1066.64,836,4594,5410,1816,2644,26
+"PREDICTED: Chlorocebus sabaeus insulin (INS), transcript variant X1, mRNA",XM_008004561,91.52,1.01236e-76,307.664,224,6194,6416,2640,2862,2
+"Expression vector pSP20, complete sequence",MN811117,100.0,0.0,1646.49,891,4149,5039,38,928,0
+"Gorilla gorilla insulin gene, partial cds",AY092023,96.05,0.0,1594.78,988,5313,6295,1,978,15
+C.aethiops gene for preproinsulin,X61092,89.68,0.0,1511.68,1221,4606,5795,53,1254,50
+C.aethiops gene for preproinsulin,X61092,89.23,0.0,835.806,678,5833,6509,1244,1909,13
+"Homo sapiens chromosome 11 tyrosine hydroxylase (TH) gene, introns 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, and 13",AH010044,98.81,0.0,1495.06,842,964,1802,4574,5413,5
+"Homo sapiens chromosome 11 tyrosine hydroxylase (TH) gene, introns 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, and 13",AH010044,97.7,9.23406e-142,523.722,305,528,829,4169,4473,3
+"Homo sapiens chromosome 11 tyrosine hydroxylase (TH) gene, introns 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, and 13",AH010044,98.33,1.2463e-110,420.31,240,194,431,3829,4068,2
+"Pongo pygmaeus insulin gene, partial cds",AY092024,93.33,0.0,1439.66,989,5313,6295,1,972,23
+"PREDICTED: Pan troglodytes insulin (INS), transcript variant X1, mRNA",XM_016919751,98.39,0.0,1421.19,808,4603,5410,4,811,0
+"PREDICTED: Pan troglodytes insulin (INS), transcript variant X1, mRNA",XM_016919751,96.79,2.87511e-62,259.651,156,6190,6344,804,958,2
+Human insulin gene: alpha allele 5'flank (ullrich),J00266,96.49,0.0,1360.25,827,3802,4625,2,824,7
+Human insulin gene: alpha allele 5'flank (ullrich),J00266,95.35,0.0,1219.91,774,4219,4985,590,1358,12
+"Owl monkey (A.trivirgatus) insulin gene, complete cds",J02989,84.94,0.0,1354.71,1388,4605,5956,128,1496,55
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_024254901,94.95,0.0,1334.4,852,2579,3430,2213,3063,1
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_024254901,96.26,0.0,1229.14,749,1800,2548,1465,2213,0
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_024254901,96.4,2.25427e-53,230.105,139,826,964,1330,1468,0
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_024254901,95.88,1.07891e-31,158.086,97,431,527,1237,1333,0
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_024254901,100.0,8.51941e-18,111.919,60,134,193,1178,1237,0
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_024254904,94.95,0.0,1334.4,852,2579,3430,2120,2970,1
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_024254904,96.26,0.0,1229.14,749,1800,2548,1372,2120,0
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_024254904,96.4,2.25427e-53,230.105,139,826,964,1237,1375,0
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_024254904,95.88,1.07891e-31,158.086,97,431,527,1144,1240,0
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_024254904,100.0,8.51941e-18,111.919,60,134,193,1085,1144,0
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_024254903,94.95,0.0,1334.4,852,2579,3430,2132,2982,1
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_024254903,96.26,0.0,1229.14,749,1800,2548,1384,2132,0
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_024254903,96.4,2.25427e-53,230.105,139,826,964,1249,1387,0
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_024254903,95.88,1.07891e-31,158.086,97,431,527,1156,1252,0
+"PREDICTED: Pongo abelii tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_024254903,100.0,8.51941e-18,111.919,60,134,193,1097,1156,0
+"PREDICTED: Pan paniscus insulin (INS), mRNA",XM_034931941,98.54,0.0,1332.55,754,4657,5410,1,754,0
+"PREDICTED: Pan paniscus insulin (INS), mRNA",XM_034931941,97.44,6.17965e-64,265.191,156,6190,6344,747,901,2
+"Human tyrosine hydroxylase gene, 3' flank",M93281,97.65,0.0,1308.55,765,2309,3073,1,759,6
+"Homo sapiens insulin isoform U1 (INS) mRNA, complete cds, alternatively spliced",MT335687,100.0,0.0,1286.39,696,4715,5410,1,696,0
+"Homo sapiens insulin isoform U1 (INS) mRNA, complete cds, alternatively spliced",MT335687,99.12,2.69776e-107,409.23,228,6190,6416,689,915,2
+Homo sapiens insulin repeat instability region (LOC109623489) on chromosome 11,NG_052838,100.0,0.0,1105.42,598,4124,4721,598,1,0
+Human insulin gene: beta allele 5'flank (ullrich),J00267,98.3,0.0,924.445,529,3802,4328,2,529,3
+Human insulin gene: beta allele 5'flank (ullrich),J00267,97.06,0.0,798.873,477,4513,4985,414,889,5
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 6, mRNA",NM_001440537,100.0,0.0,863.506,467,1800,2266,1079,1545,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 6, mRNA",NM_001440537,99.28,4.81108e-60,252.265,139,826,964,944,1082,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 6, mRNA",NM_001440537,100.0,2.30262e-38,180.245,97,431,527,851,947,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 6, mRNA",NM_001440537,100.0,8.51941e-18,111.919,60,134,193,792,851,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 4, mRNA",NM_001440535,100.0,0.0,863.506,467,1800,2266,1373,1839,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 4, mRNA",NM_001440535,99.28,4.81108e-60,252.265,139,826,964,1238,1376,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 4, mRNA",NM_001440535,100.0,2.30262e-38,180.245,97,431,527,1145,1241,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 4, mRNA",NM_001440535,100.0,8.51941e-18,111.919,60,134,193,1086,1145,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 5, mRNA",NM_001440536,100.0,0.0,863.506,467,1800,2266,1091,1557,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 5, mRNA",NM_001440536,99.28,4.81108e-60,252.265,139,826,964,956,1094,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 5, mRNA",NM_001440536,100.0,2.30262e-38,180.245,97,431,527,863,959,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 5, mRNA",NM_001440536,100.0,8.51941e-18,111.919,60,134,193,804,863,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 3, mRNA",NM_199293,100.0,0.0,863.506,467,1800,2266,1442,1908,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 3, mRNA",NM_199293,99.28,4.81108e-60,252.265,139,826,964,1307,1445,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 3, mRNA",NM_199293,100.0,2.30262e-38,180.245,97,431,527,1214,1310,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 3, mRNA",NM_199293,100.0,8.51941e-18,111.919,60,134,193,1155,1214,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 2, mRNA",NM_000360,100.0,0.0,863.506,467,1800,2266,1361,1827,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 2, mRNA",NM_000360,99.28,4.81108e-60,252.265,139,826,964,1226,1364,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 2, mRNA",NM_000360,100.0,2.30262e-38,180.245,97,431,527,1133,1229,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 2, mRNA",NM_000360,100.0,8.51941e-18,111.919,60,134,193,1074,1133,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 1, mRNA",NM_199292,100.0,0.0,863.506,467,1800,2266,1454,1920,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 1, mRNA",NM_199292,99.28,4.81108e-60,252.265,139,826,964,1319,1457,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 1, mRNA",NM_199292,100.0,2.30262e-38,180.245,97,431,527,1226,1322,0
+"Homo sapiens tyrosine hydroxylase (TH), transcript variant 1, mRNA",NM_199292,100.0,8.51941e-18,111.919,60,134,193,1167,1226,0
+"Human tyrosine hydroxylase type 4 mRNA, complete cds",M17589,100.0,0.0,863.506,467,1800,2266,1434,1900,0
+"Human tyrosine hydroxylase type 4 mRNA, complete cds",M17589,99.28,4.81108e-60,252.265,139,826,964,1299,1437,0
+"Human tyrosine hydroxylase type 4 mRNA, complete cds",M17589,97.94,4.9843e-35,169.165,97,431,527,1206,1302,0
+"Human tyrosine hydroxylase type 4 mRNA, complete cds",M17589,100.0,8.51941e-18,111.919,60,134,193,1147,1206,0
+"Homo sapiens tyrosine hydroxylase isoform D2,8,9 (TH) mRNA, complete cds, alternatively spliced",DQ677337,100.0,0.0,861.659,466,1800,2265,1071,1536,0
+"Homo sapiens tyrosine hydroxylase isoform D2,8,9 (TH) mRNA, complete cds, alternatively spliced",DQ677337,99.28,4.81108e-60,252.265,139,826,964,936,1074,0
+"Homo sapiens tyrosine hydroxylase isoform D2,8,9 (TH) mRNA, complete cds, alternatively spliced",DQ677337,100.0,2.30262e-38,180.245,97,431,527,843,939,0
+"Homo sapiens tyrosine hydroxylase isoform D2,8,9 (TH) mRNA, complete cds, alternatively spliced",DQ677337,100.0,8.51941e-18,111.919,60,134,193,784,843,0
+"Homo sapiens tyrosine hydroxylase isoform D1b,2,8,9 (TH) mRNA, complete cds, alternatively spliced",DQ677336,100.0,0.0,861.659,466,1800,2265,1059,1524,0
+"Homo sapiens tyrosine hydroxylase isoform D1b,2,8,9 (TH) mRNA, complete cds, alternatively spliced",DQ677336,99.28,4.81108e-60,252.265,139,826,964,924,1062,0
+"Homo sapiens tyrosine hydroxylase isoform D1b,2,8,9 (TH) mRNA, complete cds, alternatively spliced",DQ677336,100.0,2.30262e-38,180.245,97,431,527,831,927,0
+"Homo sapiens tyrosine hydroxylase isoform D1b,2,8,9 (TH) mRNA, complete cds, alternatively spliced",DQ677336,100.0,8.51941e-18,111.919,60,134,193,772,831,0
+Human mRNA for tyrosine hydroxylase type 3,Y00414,100.0,0.0,861.659,466,1800,2265,1426,1891,0
+Human mRNA for tyrosine hydroxylase type 3,Y00414,99.28,4.81108e-60,252.265,139,826,964,1291,1429,0
+Human mRNA for tyrosine hydroxylase type 3,Y00414,97.94,4.9843e-35,169.165,97,431,527,1198,1294,0
+Human mRNA for tyrosine hydroxylase type 3,Y00414,100.0,8.51941e-18,111.919,60,134,193,1139,1198,0
+Human mRNA for tyrosine hydroxylase (HTH-1),X05290,100.0,0.0,861.659,466,1800,2265,1351,1816,0
+Human mRNA for tyrosine hydroxylase (HTH-1),X05290,99.28,4.81108e-60,252.265,139,826,964,1216,1354,0
+Human mRNA for tyrosine hydroxylase (HTH-1),X05290,97.94,4.9843e-35,169.165,97,431,527,1123,1219,0
+Human mRNA for tyrosine hydroxylase (HTH-1),X05290,100.0,8.51941e-18,111.919,60,134,193,1064,1123,0
+"insulin {promoter} [human, Genomic, 450 nt]",S99616,99.33,0.0,809.953,448,4589,5035,3,450,1
+"PREDICTED: Pan troglodytes tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_016920185,97.86,0.0,804.413,467,1800,2266,1408,1870,4
+"PREDICTED: Pan troglodytes tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_016920185,97.12,4.84523e-55,235.645,139,826,964,1273,1411,0
+"PREDICTED: Pan troglodytes tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_016920185,98.97,1.07131e-36,174.705,97,431,527,1180,1276,0
+"PREDICTED: Pan troglodytes tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_016920185,98.33,3.9637e-16,106.379,60,134,193,1121,1180,0
+"PREDICTED: Pan troglodytes tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_016920184,97.86,0.0,804.413,467,1800,2266,1420,1882,4
+"PREDICTED: Pan troglodytes tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_016920184,97.12,4.84523e-55,235.645,139,826,964,1285,1423,0
+"PREDICTED: Pan troglodytes tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_016920184,98.97,1.07131e-36,174.705,97,431,527,1192,1288,0
+"PREDICTED: Pan troglodytes tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_016920184,98.33,3.9637e-16,106.379,60,134,193,1133,1192,0
+"PREDICTED: Pan paniscus tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_003816061,97.86,0.0,804.413,467,1800,2266,1393,1855,4
+"PREDICTED: Pan paniscus tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_003816061,97.12,4.84523e-55,235.645,139,826,964,1258,1396,0
+"PREDICTED: Pan paniscus tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_003816061,98.97,1.07131e-36,174.705,97,431,527,1165,1261,0
+"PREDICTED: Pan paniscus tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_003816061,98.33,3.9637e-16,106.379,60,134,193,1106,1165,0
+"PREDICTED: Pan paniscus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_008969091,97.86,0.0,804.413,467,1800,2266,1395,1857,4
+"PREDICTED: Pan paniscus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_008969091,97.12,4.84523e-55,235.645,139,826,964,1260,1398,0
+"PREDICTED: Pan paniscus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_008969091,98.97,1.07131e-36,174.705,97,431,527,1167,1263,0
+"PREDICTED: Pan paniscus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_008969091,98.33,3.9637e-16,106.379,60,134,193,1108,1167,0
+Human hypervariable DNA 5' to the insulin (I4) gene,M26868,93.87,0.0,804.413,538,4091,4625,1,533,8
+Human hypervariable DNA 5' to the insulin (I4) gene,M26868,92.07,0.0,713.927,517,4219,4725,882,1393,15
+"PREDICTED: Pongo pygmaeus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_054439354,97.42,0.0,795.18,466,1800,2265,1361,1826,0
+"PREDICTED: Pongo pygmaeus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_054439354,96.4,2.25427e-53,230.105,139,826,964,1226,1364,0
+"PREDICTED: Pongo pygmaeus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_054439354,95.88,1.07891e-31,158.086,97,431,527,1133,1229,0
+"PREDICTED: Pongo pygmaeus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_054439354,100.0,8.51941e-18,111.919,60,134,193,1074,1133,0
+"PREDICTED: Gorilla gorilla gorilla tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_019036302,97.43,0.0,793.333,467,1800,2266,1447,1909,4
+"PREDICTED: Gorilla gorilla gorilla tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_019036302,98.53,1.04142e-56,241.185,136,829,964,1315,1450,0
+"PREDICTED: Gorilla gorilla gorilla tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_019036302,97.94,4.9843e-35,169.165,97,431,527,1219,1315,0
+"PREDICTED: Gorilla gorilla gorilla tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_019036302,100.0,8.51941e-18,111.919,60,134,193,1160,1219,0
+"Homo sapiens insulin (INS), transcript variant 3, mRNA",NM_001185098,100.0,0.0,785.946,425,4986,5410,1,425,0
+"Homo sapiens insulin (INS), transcript variant 3, mRNA",NM_001185098,99.12,2.69776e-107,409.23,228,6190,6416,418,644,2
+"PREDICTED: Symphalangus syndactylus tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_055294547,96.59,0.0,776.713,469,1800,2266,1361,1829,2
+"PREDICTED: Symphalangus syndactylus tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_055294547,97.12,4.84523e-55,235.645,139,826,964,1226,1364,0
+"PREDICTED: Symphalangus syndactylus tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_055294547,94.85,5.01969e-30,152.546,97,431,527,1133,1229,0
+"PREDICTED: Symphalangus syndactylus tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_055294547,100.0,6.58591e-19,115.613,62,132,193,1072,1133,0
+"PREDICTED: Symphalangus syndactylus tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_055294546,96.59,0.0,776.713,469,1800,2266,1442,1910,2
+"PREDICTED: Symphalangus syndactylus tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_055294546,97.12,4.84523e-55,235.645,139,826,964,1307,1445,0
+"PREDICTED: Symphalangus syndactylus tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_055294546,94.85,5.01969e-30,152.546,97,431,527,1214,1310,0
+"PREDICTED: Symphalangus syndactylus tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_055294546,100.0,6.58591e-19,115.613,62,132,193,1153,1214,0
+"PREDICTED: Symphalangus syndactylus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_055294543,96.59,0.0,776.713,469,1800,2266,1454,1922,2
+"PREDICTED: Symphalangus syndactylus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_055294543,97.12,4.84523e-55,235.645,139,826,964,1319,1457,0
+"PREDICTED: Symphalangus syndactylus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_055294543,94.85,5.01969e-30,152.546,97,431,527,1226,1322,0
+"PREDICTED: Symphalangus syndactylus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_055294543,100.0,6.58591e-19,115.613,62,132,193,1165,1226,0
+"PREDICTED: Cercocebus atys tyrosine hydroxylase (TH), mRNA",XM_012041182,96.57,0.0,774.866,467,1800,2266,1345,1811,0
+"PREDICTED: Cercocebus atys tyrosine hydroxylase (TH), mRNA",XM_012041182,95.59,4.87963e-50,219.025,136,829,964,1213,1348,0
+"PREDICTED: Cercocebus atys tyrosine hydroxylase (TH), mRNA",XM_012041182,93.85,2.38553e-13,97.1461,65,129,193,1054,1117,1
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X5, mRNA",XM_011988219,96.57,0.0,774.866,467,1800,2266,1646,2112,0
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X5, mRNA",XM_011988219,94.96,4.87963e-50,219.025,139,826,964,1511,1649,0
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X5, mRNA",XM_011988219,93.85,2.38553e-13,97.1461,65,129,193,1355,1418,1
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_011988218,96.57,0.0,774.866,467,1800,2266,1658,2124,0
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_011988218,94.96,4.87963e-50,219.025,139,826,964,1523,1661,0
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_011988218,93.85,2.38553e-13,97.1461,65,129,193,1367,1430,1
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_011988217,96.57,0.0,774.866,467,1800,2266,1928,2394,0
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_011988217,94.96,4.87963e-50,219.025,139,826,964,1793,1931,0
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_011988217,93.85,2.38553e-13,97.1461,65,129,193,1637,1700,1
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_011988216,96.57,0.0,774.866,467,1800,2266,1940,2406,0
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_011988216,94.96,4.87963e-50,219.025,139,826,964,1805,1943,0
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_011988216,93.85,2.38553e-13,97.1461,65,129,193,1649,1712,1
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_011988215,96.57,0.0,774.866,467,1800,2266,2024,2490,0
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_011988215,94.96,4.87963e-50,219.025,139,826,964,1889,2027,0
+"PREDICTED: Mandrillus leucophaeus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_011988215,93.85,2.38553e-13,97.1461,65,129,193,1733,1796,1
+"PREDICTED: Macaca fascicularis tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_074012876,96.36,0.0,769.327,467,1800,2266,1438,1904,0
+"PREDICTED: Macaca fascicularis tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_074012876,94.12,1.05626e-46,207.945,136,829,964,1306,1441,0
+"PREDICTED: Macaca fascicularis tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_074012876,93.85,2.38553e-13,97.1461,65,129,193,1147,1210,1
+"PREDICTED: Macaca fascicularis tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_045370625,96.36,0.0,769.327,467,1800,2266,1374,1840,0
+"PREDICTED: Macaca fascicularis tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_045370625,94.12,1.05626e-46,207.945,136,829,964,1242,1377,0
+"PREDICTED: Macaca fascicularis tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_045370625,93.85,2.38553e-13,97.1461,65,129,193,1083,1146,1
+"PREDICTED: Macaca fascicularis tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_045370626,96.36,0.0,769.327,467,1800,2266,1342,1808,0
+"PREDICTED: Macaca fascicularis tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_045370626,94.12,1.05626e-46,207.945,136,829,964,1210,1345,0
+"PREDICTED: Macaca fascicularis tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_045370626,93.85,2.38553e-13,97.1461,65,129,193,1051,1114,1
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X5, mRNA",XM_050757883,96.36,0.0,769.327,467,1800,2266,1053,1519,0
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X5, mRNA",XM_050757883,94.12,1.05626e-46,207.945,136,829,964,921,1056,0
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X5, mRNA",XM_050757883,95.38,5.12737e-15,102.686,65,129,193,762,825,1
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_050757882,96.36,0.0,769.327,467,1800,2266,1075,1541,0
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_050757882,94.12,1.05626e-46,207.945,136,829,964,943,1078,0
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_050757882,95.38,5.12737e-15,102.686,65,129,193,784,847,1
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_050757881,96.36,0.0,769.327,467,1800,2266,1422,1888,0
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_050757881,94.12,1.05626e-46,207.945,136,829,964,1290,1425,0
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_050757881,95.38,5.12737e-15,102.686,65,129,193,1131,1194,1
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_050757880,96.36,0.0,769.327,467,1800,2266,1434,1900,0
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_050757880,94.12,1.05626e-46,207.945,136,829,964,1302,1437,0
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_050757880,95.38,5.12737e-15,102.686,65,129,193,1143,1206,1
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_050757879,96.36,0.0,769.327,467,1800,2266,1441,1907,0
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_050757879,94.12,1.05626e-46,207.945,136,829,964,1309,1444,0
+"PREDICTED: Macaca thibetana thibetana tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_050757879,95.38,5.12737e-15,102.686,65,129,193,1150,1213,1
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X10, mRNA",XM_028833051,96.36,0.0,769.327,467,1800,2266,2993,3459,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X10, mRNA",XM_028833051,94.12,1.05626e-46,207.945,136,829,964,2861,2996,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X10, mRNA",XM_028833051,93.85,2.38553e-13,97.1461,65,129,193,2702,2765,1
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X9, mRNA",XM_077961707,96.36,0.0,769.327,467,1800,2266,2894,3360,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X9, mRNA",XM_077961707,94.12,1.05626e-46,207.945,136,829,964,2762,2897,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X9, mRNA",XM_077961707,93.85,2.38553e-13,97.1461,65,129,193,2603,2666,1
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X8, mRNA",XM_028833050,96.36,0.0,769.327,467,1800,2266,2540,3006,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X8, mRNA",XM_028833050,94.12,1.05626e-46,207.945,136,829,964,2408,2543,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X8, mRNA",XM_028833050,93.85,2.38553e-13,97.1461,65,129,193,2249,2312,1
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X7, mRNA",XM_077961706,96.36,0.0,769.327,467,1800,2266,2906,3372,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X7, mRNA",XM_077961706,94.12,1.05626e-46,207.945,136,829,964,2774,2909,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X7, mRNA",XM_077961706,93.85,2.38553e-13,97.1461,65,129,193,2615,2678,1
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X6, mRNA",XM_077961705,96.36,0.0,769.327,467,1800,2266,2189,2655,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X6, mRNA",XM_077961705,94.12,1.05626e-46,207.945,136,829,964,2057,2192,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X6, mRNA",XM_077961705,93.85,2.38553e-13,97.1461,65,129,193,1898,1961,1
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X5, mRNA",XM_077961704,96.36,0.0,769.327,467,1800,2266,2260,2726,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X5, mRNA",XM_077961704,94.12,1.05626e-46,207.945,136,829,964,2128,2263,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X5, mRNA",XM_077961704,93.85,2.38553e-13,97.1461,65,129,193,1969,2032,1
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_077961703,96.36,0.0,769.327,467,1800,2266,1833,2299,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_077961703,94.12,1.05626e-46,207.945,136,829,964,1701,1836,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_077961703,93.85,2.38553e-13,97.1461,65,129,193,1542,1605,1
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_077961702,96.36,0.0,769.327,467,1800,2266,2462,2928,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_077961702,94.12,1.05626e-46,207.945,136,829,964,2330,2465,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_077961702,93.85,2.38553e-13,97.1461,65,129,193,2171,2234,1
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_077961701,96.36,0.0,769.327,467,1800,2266,2214,2680,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_077961701,94.12,1.05626e-46,207.945,136,829,964,2082,2217,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_077961701,93.85,2.38553e-13,97.1461,65,129,193,1923,1986,1
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_077961700,96.36,0.0,769.327,467,1800,2266,2474,2940,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_077961700,94.12,1.05626e-46,207.945,136,829,964,2342,2477,0
+"PREDICTED: Macaca mulatta tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_077961700,93.85,2.38553e-13,97.1461,65,129,193,2183,2246,1
+"PREDICTED: Hylobates moloch tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_032153811,96.16,0.0,765.633,469,1800,2266,1442,1910,2
+"PREDICTED: Hylobates moloch tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_032153811,97.12,4.84523e-55,235.645,139,826,964,1307,1445,0
+"PREDICTED: Hylobates moloch tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_032153811,94.85,5.01969e-30,152.546,97,431,527,1214,1310,0
+"PREDICTED: Hylobates moloch tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_032153811,98.39,3.06413e-17,110.073,62,132,193,1153,1214,0
+"PREDICTED: Hylobates moloch tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_032153810,96.16,0.0,765.633,469,1800,2266,1454,1922,2
+"PREDICTED: Hylobates moloch tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_032153810,97.12,4.84523e-55,235.645,139,826,964,1319,1457,0
+"PREDICTED: Hylobates moloch tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_032153810,94.85,5.01969e-30,152.546,97,431,527,1226,1322,0
+"PREDICTED: Hylobates moloch tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_032153810,98.39,3.06413e-17,110.073,62,132,193,1165,1226,0
+"PREDICTED: Nomascus leucogenys tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_030811477,96.16,0.0,765.633,469,1800,2266,1423,1891,2
+"PREDICTED: Nomascus leucogenys tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_030811477,97.12,4.84523e-55,235.645,139,826,964,1288,1426,0
+"PREDICTED: Nomascus leucogenys tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_030811477,95.88,1.07891e-31,158.086,97,431,527,1195,1291,0
+"PREDICTED: Nomascus leucogenys tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_030811477,100.0,6.58591e-19,115.613,62,132,193,1134,1195,0
+"PREDICTED: Nomascus leucogenys tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_030811475,96.16,0.0,765.633,469,1800,2266,1442,1910,2
+"PREDICTED: Nomascus leucogenys tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_030811475,97.12,4.84523e-55,235.645,139,826,964,1307,1445,0
+"PREDICTED: Nomascus leucogenys tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_030811475,95.88,1.07891e-31,158.086,97,431,527,1214,1310,0
+"PREDICTED: Nomascus leucogenys tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_030811475,100.0,6.58591e-19,115.613,62,132,193,1153,1214,0
+"PREDICTED: Nomascus leucogenys tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_030811474,96.16,0.0,765.633,469,1800,2266,1454,1922,2
+"PREDICTED: Nomascus leucogenys tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_030811474,97.12,4.84523e-55,235.645,139,826,964,1319,1457,0
+"PREDICTED: Nomascus leucogenys tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_030811474,95.88,1.07891e-31,158.086,97,431,527,1226,1322,0
+"PREDICTED: Nomascus leucogenys tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_030811474,100.0,6.58591e-19,115.613,62,132,193,1165,1226,0
+"PREDICTED: Hylobates moloch tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_032153813,96.16,0.0,765.633,469,1800,2266,1361,1829,2
+"PREDICTED: Hylobates moloch tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_032153813,97.12,4.84523e-55,235.645,139,826,964,1226,1364,0
+"PREDICTED: Hylobates moloch tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_032153813,94.85,5.01969e-30,152.546,97,431,527,1133,1229,0
+"PREDICTED: Hylobates moloch tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_032153813,98.39,3.06413e-17,110.073,62,132,193,1072,1133,0
+"PREDICTED: Macaca nemestrina tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_011721306,96.15,0.0,763.787,467,1800,2266,1381,1847,0
+"PREDICTED: Macaca nemestrina tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_011721306,92.65,2.28639e-43,196.865,136,829,964,1249,1384,0
+"PREDICTED: Macaca nemestrina tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_011721306,95.38,5.12737e-15,102.686,65,129,193,1090,1153,1
+"PREDICTED: Macaca nemestrina tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_011721305,96.15,0.0,763.787,467,1800,2266,1393,1859,0
+"PREDICTED: Macaca nemestrina tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_011721305,92.65,2.28639e-43,196.865,136,829,964,1261,1396,0
+"PREDICTED: Macaca nemestrina tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_011721305,95.38,5.12737e-15,102.686,65,129,193,1102,1165,1
+"PREDICTED: Chlorocebus sabaeus tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_073006504,95.93,0.0,758.247,467,1800,2266,1473,1939,0
+"PREDICTED: Chlorocebus sabaeus tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_073006504,94.96,4.87963e-50,219.025,139,826,964,1338,1476,0
+"PREDICTED: Chlorocebus sabaeus tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_008004390,95.93,0.0,758.247,467,1800,2266,1374,1840,0
+"PREDICTED: Chlorocebus sabaeus tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_008004390,94.96,4.87963e-50,219.025,139,826,964,1239,1377,0
+"PREDICTED: Chlorocebus sabaeus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_008004333,95.93,0.0,758.247,467,1800,2266,1388,1854,0
+"PREDICTED: Chlorocebus sabaeus tyrosine hydroxylase (TH), transcript variant X1, mRNA",XM_008004333,94.96,4.87963e-50,219.025,139,826,964,1253,1391,0
+"PREDICTED: Papio anubis tyrosine hydroxylase (TH), mRNA",XM_021925398,95.72,0.0,752.707,467,1800,2266,1485,1951,0
+"PREDICTED: Papio anubis tyrosine hydroxylase (TH), mRNA",XM_021925398,94.24,2.27027e-48,213.485,139,826,964,1350,1488,0
+"PREDICTED: Papio anubis tyrosine hydroxylase (TH), mRNA",XM_021925398,93.85,2.38553e-13,97.1461,65,129,193,1194,1257,1
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X5, mRNA",XM_010382060,96.26,0.0,747.167,455,1800,2254,1053,1507,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X5, mRNA",XM_010382060,94.24,2.27027e-48,213.485,139,826,964,918,1056,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X5, mRNA",XM_010382060,94.85,5.01969e-30,152.546,97,431,527,825,921,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X5, mRNA",XM_010382060,96.67,1.84413e-14,100.839,60,134,193,766,825,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_010382059,96.26,0.0,747.167,455,1800,2254,1075,1529,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_010382059,94.24,2.27027e-48,213.485,139,826,964,940,1078,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_010382059,94.85,5.01969e-30,152.546,97,431,527,847,943,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X4, mRNA",XM_010382059,96.67,1.84413e-14,100.839,60,134,193,788,847,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_010382058,96.26,0.0,747.167,455,1800,2254,1422,1876,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_010382058,94.24,2.27027e-48,213.485,139,826,964,1287,1425,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_010382058,94.85,5.01969e-30,152.546,97,431,527,1194,1290,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X3, mRNA",XM_010382058,96.67,1.84413e-14,100.839,60,134,193,1135,1194,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_010382056,96.21,0.0,736.087,449,1800,2248,1434,1882,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_010382056,94.24,2.27027e-48,213.485,139,826,964,1299,1437,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_010382056,94.85,5.01969e-30,152.546,97,431,527,1206,1302,0
+"PREDICTED: Rhinopithecus roxellana tyrosine hydroxylase (TH), transcript variant X2, mRNA",XM_010382056,96.67,1.84413e-14,100.839,60,134,193,1147,1206,0

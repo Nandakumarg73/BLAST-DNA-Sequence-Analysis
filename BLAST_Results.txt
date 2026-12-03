@@ -1,0 +1,37 @@
+PROJECT: DNA Sequence Similarity Analysis Using NCBI BLAST
+
+Query:
+Human insulin (INS) gene
+
+Query Accession:
+NG_007114.1
+
+Query Length:
+8416 bp
+
+BLAST Program:
+BLASTN (Megablast)
+
+Database:
+Nucleotide collection (nt)
+
+Matching Subject:
+Homo sapiens INS-IGF2 readthrough
+
+Subject Accession:
+NG_050578.1
+
+Alignment Results:
+Alignment Score: 15542 bits
+E-value: 0.0
+Query Coverage: 100%
+Sequence Identity: 100%
+Identities: 8416/8416
+Gaps: 0/8416
+Strand: Plus/Plus
+
+Interpretation:
+The submitted human insulin reference sequence
+showed a 100% identical alignment across all
+8416 nucleotide positions with a region of the
+human INS-IGF2 readthrough reference sequence.
